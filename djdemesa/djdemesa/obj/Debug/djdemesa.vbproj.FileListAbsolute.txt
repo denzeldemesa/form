@@ -1,0 +1,13 @@
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\bin\Debug\djdemesa.exe.config
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\bin\Debug\djdemesa.exe
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\bin\Debug\djdemesa.pdb
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\bin\Debug\djdemesa.xml
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\obj\Debug\djdemesa.vbproj.AssemblyReference.cache
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\obj\Debug\djdemesa.djdemesa.resources
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\obj\Debug\djdemesa.Form1.resources
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\obj\Debug\djdemesa.Resources.resources
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\obj\Debug\djdemesa.vbproj.GenerateResource.cache
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\obj\Debug\djdemesa.vbproj.CoreCompileInputs.cache
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\obj\Debug\djdemesa.exe
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\obj\Debug\djdemesa.xml
+C:\Users\LAB 1 - PC 5\source\repos\djdemesa\djdemesa\obj\Debug\djdemesa.pdb
